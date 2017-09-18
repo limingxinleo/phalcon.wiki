@@ -8,3 +8,6 @@
 [Phalcon 官网](https://docs.phalconphp.com/zh/latest/index.html)
 
 ## 目录
+* [安装](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Install)
+* [目录结构](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Struct)
+
