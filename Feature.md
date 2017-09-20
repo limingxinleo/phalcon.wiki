@@ -3,3 +3,4 @@
 * [自定义消息队列](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Queue)
 * [通用消息队列](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/DefaultQueue)
 * [定时脚本](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Schedule)
+* [Swoole Server](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/SwooleServer)
