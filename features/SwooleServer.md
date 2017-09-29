@@ -60,3 +60,32 @@ php run test:test
 # 测试
 php run test:test@tcp
 ~~~
+
+### 使用Systemd管理
+1. 新建socket.service
+~~~
+[Unit]
+Description=Socket Server
+After=network.target
+After=syslog.target
+
+[Service]
+Type=forking
+PIDFile=/opt/www/phalcon/socket.pid
+ExecStart=/usr/local/bin/php /opt/www/phalcon/run server
+ExecStop=/bin/kill $MAINPID
+ExecReload=/bin/kill -USR1 $MAINPID
+Restart=always
+
+[Install]
+WantedBy=multi-user.target graphical.target
+~~~
+
+2. 移动socket.service 到 /etc/systemd/system
+
+3. 开机启动
+~~~
+systemctl enable socket.service
+~~~
+
+> 就会在/etc/systemd/system/multi-user.target.wants/目录下新建一个/usr/lib/systemd/system/socket.service 文件的链接。
