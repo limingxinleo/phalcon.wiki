@@ -4,6 +4,7 @@
 * [通用消息队列](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/DefaultQueue)
 * [定时脚本](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Schedule)
 * [Swoole Server](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/SwooleServer)
+* [Mongo工具类](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/MongoUtil)
 
 ### 其他依赖
 * [Logger](https://github.com/limingxinleo/x-phalcon-logger/blob/master/README.md)
