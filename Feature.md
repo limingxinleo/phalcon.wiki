@@ -8,3 +8,5 @@
 
 ### 其他依赖
 * [Logger](https://github.com/limingxinleo/x-phalcon-logger/blob/master/README.md)
+* [中间件 Middleware](https://github.com/limingxinleo/x-phalcon-middleware/blob/master/README.md)
+
