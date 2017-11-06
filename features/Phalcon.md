@@ -26,6 +26,40 @@ class UserModel extends \Phalcon\Mvc\Model
         ]);
     }
 }
+
 $model = new UserModel(1);
 $articles = $model->articles;
+~~~
+
+- Model Eager Load
+> composer require phalcon/incubator
+> [官方文档](https://github.com/phalcon/incubator/tree/master/Library/Phalcon/Mvc/Model)
+
+~~~php
+<?php 
+use ArticleModel;
+use Phalcon\Mvc\Model\EagerLoadingTrait;
+
+class UserModel extends \Phalcon\Mvc\Model
+{
+    use EagerLoadingTrait;
+    
+    public function initialize()
+    {
+        $this->hasMany('id', ArticleModel::class, 'user_id',[
+            'alias' => 'articles', // 别名
+            'reusable' => true // 是否复用
+        ]);
+    }
+}
+
+$user = UserModel::with(['articles'], [
+    'conditions' => 'id IN (?,?)',
+    'bind'=>[1,2]
+]);
+foreach ($user as $v) {
+    foreach ($v->articles as $b) {
+        // each article
+    }
+}
 ~~~
