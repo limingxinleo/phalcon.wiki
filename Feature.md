@@ -8,6 +8,7 @@
 
 ## Phalcon基本特性
 * [路由](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Router)
+* [模型](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Model)
 
 ### 其他依赖
 * [Logger](https://github.com/limingxinleo/x-phalcon-logger/blob/master/README.md)
