@@ -2,6 +2,8 @@
 ~~~
 www  WEB部署目录（或者子目录）
 ├─app                   项目文件
+│ ├─biz                 业务层
+│ ├─common              公共模块
 │ ├─config              配置文件
 │ │ ├─routes            路由文件
 │ │ ├─app.php           项目配置文件
@@ -11,7 +13,6 @@ www  WEB部署目录（或者子目录）
 │ ├─controllers         控制器目录
 │ ├─core                核心开发目录
 │ ├─jobs                通用消息脚本目录
-│ ├─logics              逻辑层目录
 │ ├─models              模型目录
 │ ├─tasks               任务目录
 │ ├─utils               工具类库
