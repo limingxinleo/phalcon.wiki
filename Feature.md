@@ -11,6 +11,9 @@
 * [模型](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Model)
 
 ### 其他依赖
-* [Logger](https://github.com/limingxinleo/x-phalcon-logger/blob/master/README.md)
-* [中间件 Middleware](https://github.com/limingxinleo/x-phalcon-middleware/blob/master/README.md)
+* [Logger](https://github.com/limingxinleo/x-phalcon-logger)
+* [中间件 Middleware](https://github.com/limingxinleo/x-phalcon-middleware)
+
+### 未默认加载的依赖
+* [Enum](https://github.com/limingxinleo/x-phalcon-enum)
 
