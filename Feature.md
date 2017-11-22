@@ -13,6 +13,7 @@
 ### 其他依赖
 * [Logger](https://github.com/limingxinleo/x-phalcon-logger)
 * [中间件 Middleware](https://github.com/limingxinleo/x-phalcon-middleware)
+* [Redis单例工厂](https://github.com/limingxinleo/x-redis)
 
 ### 未默认加载的依赖
 * [Enum](https://github.com/limingxinleo/x-phalcon-enum)
