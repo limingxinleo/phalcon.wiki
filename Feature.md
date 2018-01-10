@@ -5,6 +5,8 @@
 * [定时脚本](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Schedule)
 * [Swoole Server](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/SwooleServer)
 * [Mongo工具类](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/MongoUtil)
+* [多库单表设计](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/MultiLibrary)
+* [单库多表设计](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/MultiTalbe)
 
 ## Phalcon基本特性
 * [路由](https://github.com/limingxinleo/simple-subcontrollers.phalcon/wiki/Router)
