@@ -1,6 +1,6 @@
 ## 多库单表设计
 
-[例子](https://github.com/limingxinleo/service-demo-order)
+[例子仓库](https://github.com/limingxinleo/service-demo-order)
 
 ## 设计思路
 Phalcon单模型对应多表的支持并不友好，故继续使用单模型对应单表的结构
