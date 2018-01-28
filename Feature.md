@@ -19,4 +19,5 @@
 
 ### 未默认加载的依赖
 * [Enum](https://github.com/limingxinleo/x-phalcon-enum)
+* [ConfigCenter](https://github.com/limingxinleo/x-phalcon-config-center)
 
