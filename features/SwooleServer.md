@@ -99,6 +99,7 @@ WantedBy=multi-user.target graphical.target
 ~~~
 
 2. 移动socket.service 到 /etc/systemd/system
+> 注意，这里不能建立软连接，如果非要建立软连接，请确保每个项目内socket.service不要重名
 
 3. 开机启动
 ~~~
